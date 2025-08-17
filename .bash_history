@@ -287,3 +287,74 @@ systemrestart jenkins
 systemctl restart jenkins
 ls
 systemctl restart jenkins
+git pull
+ls -al
+git init
+git config --global init.defaultBranch main
+git init
+git pull
+git-pull(1)
+ git pull remote main
+ git pull narendra2-2 main
+git remote -v
+origin    narendra2-2 (fetch)
+origin    narendra2-2 (push)
+ 
+origin narendra2-2  origin narendra2-2
+git remote set-url origin https://github.com/narendra2-2/Java-Projects-Collections.git
+git push origin origin    narendra2-2
+git remote -v
+ls -al
+git init
+git push
+ git remote add main https://github.com/narendra2-2/Java-Projects-Collections.git
+git remote -v
+git pull
+git pull main master
+git add
+ls
+git fetch
+git merge
+git branch feature
+git
+git clone https://github.com/narendra2-2/Java-Projects-Collections.git
+ls
+git branch
+git branch main
+cd git
+git rebase
+git rebase master
+git init
+git confing --global usermail
+git config --global user.name "narendra2-2"
+git config --global user.email "narendra76g@gmail.com"
+git branch
+touch file1
+cat > file1
+git add
+git add .
+ls
+git status
+git restore --staged Java-Projects-Collections 
+git log
+git status
+git restore --staged Java-Projects-Collections 
+git commit -m "narendra java"
+git push
+ git push --set-upstream main master
+  git push --set-upstream main master
+ls
+cd /var/lib/jenkins
+ls
+cd workspace
+ls
+cd  'pipeline project 3' 
+ls
+cd target
+ls
+cd /var/lib/jenlins
+cd /var/lib/jenkins
+ls
+vi jenkins.model.JenkinsLocationConfiguration.xml
+systemctl restart jenkins
+ls
